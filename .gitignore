@@ -1,1 +1,3 @@
-lines above
+venv/
+__pycache__/
+*.pyc
